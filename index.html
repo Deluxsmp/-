@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Website</title>
+    <style>
+        /* CSS: Black & Red Theme */
+        body { margin: 0; font-family: sans-serif; background: #0d0d0d; color: #fff; }
+        
+        /* মেনু বার */
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: #000; border-bottom: 2px solid #ff0000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #ff0000; }
+        
+        /* মেনু আইকন (তিনটি দাগ) */
+        .menu-toggle { font-size: 2rem; cursor: pointer; color: #ff0000; }
+        
+        /* ড্রপডাউন মেনু */
+        .nav-links { display: none; flex-direction: column; background: #1a1a1a; padding: 20px; text-align: center; }
+        .nav-links a { color: #fff; padding: 15px; text-decoration: none; font-weight: bold; border-bottom: 1px solid #333; }
+        .nav-links a.active { color: #ff0000; }
+        
+        .content { padding: 50px; text-align: center; animation: slideIn 0.8s ease-out; }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">MY COMMUNITY</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</div>
+
+<!-- মেনু লিংক -->
+<div id="navLinks" class="nav-links">
+    <a href="index.html" class="active">HOME</a>
+    <a href="services.html">SERVICES</a>
+    <a href="partnership.html">PARTNERSHIP</a>
+    <a href="social.html">SOCIAL</a>
+</div>
+
+<div class="content">
+    <h1>WELCOME TO OUR COMMUNITY</h1>
+    <p>এখানে আপনার ওয়েবসাইটের বিস্তারিত তথ্য লিখুন।</p>
+</div>
+
+<script>
+    function toggleMenu() {
+        var x = document.getElementById("navLinks");
+        if (x.style.display === "flex") { x.style.display = "none"; } 
+        else { x.style.display = "flex"; }
+    }
+</script>
+
+</body>
+</html>
